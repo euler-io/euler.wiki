@@ -1,5 +1,5 @@
 Dependency
-----------
+==========
 Add the euler-core dependency to your project. It is available at the maven central: [![Maven Central](https://img.shields.io/maven-central/v/com.github.euler-io/euler-core.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22com.github.euler-io%22%20AND%20a:%22euler-core%22).
 
 Maven example:
@@ -12,4 +12,53 @@ Maven example:
 ```
 
 Implementation
---------------
+==============
+
+Object Oriented Style
+---------------------
+
+```java
+    public class OOTask extends AbstractTask {
+
+        public OOTask(String name) {
+            super(name);
+        }
+
+        @Override
+        protected ItemProcessor itemProcessor() {
+            return new OOSampleProcessor();
+        }
+
+    }
+```
+
+```java
+    public class OOSampleProcessor implements ItemProcessor {
+
+        @Override
+        public ProcessingContext process(Item item) {
+            ProcessingContext.Builder builder = ProcessingContext.builder();
+            builder.metadata("oo-sample", "metadata for " + item.itemURI);
+            builder.context("oo-sample", "context for " + item.itemURI);
+            return builder.build();
+        }
+
+    }
+```
+
+Functional Style
+----------------
+```java
+    Task functionalTask = new AbstractTask("functional-task") {
+
+        @Override
+        protected ItemProcessor itemProcessor() {
+            return (item) -> {
+                return ProcessingContext.builder()
+                    .metadata("functional-sample", "metadata for " + item.itemURI)
+                    .context("functional-sample", "context for " + item.itemURI)
+                    .build();
+            };
+        }
+    };
+```
