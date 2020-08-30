@@ -62,3 +62,7 @@ Functional Style
         }
     };
 ```
+
+Samples
+=======
+All code here is extracted from [the samples module](https://github.com/euler-io/euler/tree/master/euler-sample/src/main/java/com/github/euler/sample).
