@@ -34,6 +34,32 @@ public class OOSource implements Source {
 }
 ```
 
+```java
+public class OOPausableSource extends AbstractPausableSource implements PausableSource, Source {
+
+    private URI uri;
+
+    @Override
+    public void prepareScan(URI uri) {
+        this.uri = uri;
+    }
+
+    @Override
+    public boolean doScan(SourceListener listener) throws IOException {
+        try {
+
+            URI itemURI = new URI("file:///newly/found/item");
+            listener.notifyItemFound(uri, itemURI, ProcessingContext.EMPTY);
+
+            boolean finished = true;
+            return finished;
+        } catch (URISyntaxException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+}
+```
 Functional Style
 ----------------
 ```java
