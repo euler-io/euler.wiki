@@ -21,14 +21,14 @@ Task Converter
 ...
 ```
 
-Path Converter
+Type Converter
 --------------
 
 ```java
 ...
 ```
 
-Type Converter
+Path Converter
 --------------
 
 ```java
