@@ -14,9 +14,25 @@ Maven example:
 Implementation
 ==============
 
+Task Converter
+--------------
+
 ```java
 ...
+```
 
+Path Converter
+--------------
+
+```java
+...
+```
+
+Type Converter
+--------------
+
+```java
+...
 ```
 
 Samples
