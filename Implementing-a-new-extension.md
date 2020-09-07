@@ -35,6 +35,13 @@ Path Converter
 ...
 ```
 
+Extension
+---------
+
+```java
+...
+```
+
 Samples
 =======
 All code here is extracted from [the samples module](https://github.com/euler-io/euler/blob/master/euler-sample/src/main/java/com/github/euler/sample/).
