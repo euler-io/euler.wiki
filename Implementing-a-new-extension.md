@@ -18,7 +18,8 @@ Task Converter
 --------------
 
 ```java
-...
+
+
 ```
 
 Type Converter
@@ -26,6 +27,23 @@ Type Converter
 
 ```java
 ...
+import com.github.euler.configuration.AbstractTaskConfigConverter;
+...
+
+public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskConfigConverter {
+
+    @Override
+    public String type() {
+        return "oo-style-sample-task";
+    }
+
+    @Override
+    public Task convert(Config config, ConfigContext ctx, TypesConfigConverter typeConfigConverter, TasksConfigConverter tasksConfigConverter) {
+        String taskName = getName(config, tasksConfigConverter);
+        return new OOTask(taskName);
+    }
+
+}
 ```
 
 Path Converter
