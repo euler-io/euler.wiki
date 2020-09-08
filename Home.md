@@ -1,5 +1,6 @@
 Welcome to the euler wiki!
 
-* [[Creating a new task|Creating-a-pipeline]];
+* [[Implementing a new task|Implementing-a-new-task]];
 * [[Creating a new source|Implementing-a-new-source]];
+* [[Implementing a new extension|Implementing-a-new-extension]];
 * [[Creating a pipeline|Creating-a-pipeline]].
