@@ -18,6 +18,9 @@ Task Converter
 --------------
 
 ```java
+...
+import com.github.euler.configuration.AbstractTaskConfigConverter;
+...
 
 public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskConfigConverter {
 
@@ -40,9 +43,6 @@ Type Converter
 --------------
 
 ```java
-...
-import com.github.euler.configuration.AbstractTaskConfigConverter;
-...
 
 ```
 
