@@ -45,7 +45,7 @@ public class OOSampleProcessor implements ItemProcessor {
 
 }
 ```
-A simple and useful sample is [MimeTypeDetectTask](https://github.com/euler-io/euler/blob/0dfa7412a58b291f5ec82d808a185b674d8999bd/euler-tika/src/main/java/com/github/euler/tika/MimeTypeDetectTask.java) and [MimeTypeItemProcessor](https://github.com/euler-io/euler/blob/master/euler-tika/src/main/java/com/github/euler/tika/MimeTypeItemProcessor.java).
+A simple and useful sample is [MimeTypeDetectTask](https://github.com/euler-io/euler/blob/master/euler-tika/src/main/java/com/github/euler/tika/MimeTypeDetectTask.java) and [MimeTypeItemProcessor](https://github.com/euler-io/euler/blob/master/euler-tika/src/main/java/com/github/euler/tika/MimeTypeItemProcessor.java).
 
 Functional Style
 ----------------
