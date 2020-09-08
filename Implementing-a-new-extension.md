@@ -19,17 +19,6 @@ Task Converter
 
 ```java
 
-
-```
-
-Type Converter
---------------
-
-```java
-...
-import com.github.euler.configuration.AbstractTaskConfigConverter;
-...
-
 public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskConfigConverter {
 
     @Override
@@ -44,6 +33,17 @@ public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskCo
     }
 
 }
+
+```
+
+Type Converter
+--------------
+
+```java
+...
+import com.github.euler.configuration.AbstractTaskConfigConverter;
+...
+
 ```
 
 Path Converter
