@@ -32,7 +32,7 @@ Config File
 Code
 ----
 ```java
-Config config = ConfigFactory.load("sample-euler.conf");
+Config config = ConfigFactory.parseResources("sample-euler.conf");
 
 EulerConfigConverter converter = new EulerConfigConverter();
 try (Euler euler = converter.createEuler(config)) {
