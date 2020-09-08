@@ -60,6 +60,8 @@ public class OOPausableSource extends AbstractPausableSource implements Pausable
 
 }
 ```
+A useful example is [FileSource](https://github.com/euler-io/euler/blob/master/euler-file/src/main/java/com/github/euler/file/FileSource.java).
+
 Functional Style
 ----------------
 ```java
