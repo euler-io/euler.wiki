@@ -13,6 +13,10 @@ Maven example:
 
 Usage
 ==============
+Euler uses [HOCON](https://github.com/lightbend/config/blob/master/HOCON.md#hocon-human-optimized-config-object-notation) as configuration format.
+
+Config File
+-----------
 ```hocon
 {
 	source: empty
@@ -25,6 +29,8 @@ Usage
 }
 ```
 
+Code
+----
 ```java
 Config config = ConfigFactory.load("sample-euler.conf");
 
