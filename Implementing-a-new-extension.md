@@ -118,6 +118,7 @@ public class EulerSampleExtension implements EulerExtension {
 }
 ```
 A useful example is [FileExtension](https://github.com/euler-io/euler/blob/master/euler-file/src/main/java/com/github/euler/file/FileExtension.java).
+
 This class must be registered as a [service provider](https://docs.oracle.com/javase/tutorial/ext/basics/spi.html).
 
 Samples
