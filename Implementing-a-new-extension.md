@@ -43,7 +43,24 @@ Type Converter
 --------------
 
 ```java
+public class ObjectOrientedStyleSampleTypeConfigConverter implements TypeConfigConverter<Behavior<SourceCommand>> {
 
+    @Override
+    public String type() {
+        return "source";
+    }
+
+    @Override
+    public String configType() {
+        return "sample-source";
+    }
+
+    @Override
+    public Behavior<SourceCommand> convert(Config config, ConfigContext configContext, TypesConfigConverter typeConfigConverter) {
+        return SourceExecution.create(new OOSource());
+    }
+
+}
 ```
 
 Path Converter
