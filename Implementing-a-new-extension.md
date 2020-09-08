@@ -88,8 +88,32 @@ Extension
 ---------
 
 ```java
-...
+public class EulerSampleExtension implements EulerExtension {
+
+    @Override
+    public String getDescription() {
+        return "Sample Euler Extension";
+    }
+
+    @Override
+    public List<TaskConfigConverter> taskConverters() {
+        return Arrays.asList(new ObjectOrientedStyleSampleTaskConfigConverter());
+    }
+
+    @Override
+    public List<TypeConfigConverter<?>> typeConverters() {
+        return Arrays.asList(new ObjectOrientedStyleSampleTypeConfigConverter());
+    }
+
+    @Override
+    public List<ContextConfigConverter> pathConverters() {
+        return Arrays.asList(new ObjectOrientedStyleContextConfigConverter());
+    }
+
+}
 ```
+
+This class must be registered as a [service provider](https://docs.oracle.com/javase/tutorial/ext/basics/spi.html).
 
 Samples
 =======
