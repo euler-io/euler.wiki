@@ -67,7 +67,21 @@ Path Converter
 --------------
 
 ```java
-...
+public class ObjectOrientedStyleContextConfigConverter implements ContextConfigConverter {
+
+    @Override
+    public String path() {
+        return "sample-path";
+    }
+
+    @Override
+    public ConfigContext convert(ConfigValue value, ConfigContext configContext, TypesConfigConverter typesConfigConverter) {
+        Builder builder = ConfigContext.builder();
+        builder.put("some", "context");
+        return builder.build();
+    }
+
+}
 ```
 
 Extension
