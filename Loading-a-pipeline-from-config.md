@@ -13,10 +13,28 @@ Maven example:
 
 Usage
 ==============
+```hocon
+{
+	source: empty
+	tasks: [
+		empty,
+		{
+			type: empty
+		}
+	]
+}
+```
 
 ```java
-...
+Config config = ConfigFactory.load("sample-euler.conf");
 
+EulerConfigConverter converter = new EulerConfigConverter();
+try (Euler euler = converter.createEuler(config)) {
+    URI uri = new URI("file:///some/path");
+    CompletableFuture<JobProcessed> future = euler.process(uri, Duration.ofSeconds(10));
+    JobProcessed jobProcessed = future.get();
+    System.out.println("Finished processing " + jobProcessed.uri);
+}
 ```
 
 
