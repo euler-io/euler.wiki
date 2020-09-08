@@ -38,12 +38,13 @@ public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskCo
 }
 
 ```
+A useful example is [MimeTypeDetectTaskConfigConverter](https://github.com/euler-io/euler/blob/master/euler-tika/src/main/java/com/github/euler/tika/MimeTypeDetectTaskConfigConverter.java).
 
 Type Converter
 --------------
 
 ```java
-public class ObjectOrientedStyleSampleTypeConfigConverter implements TypeConfigConverter<Behavior<SourceCommand>> {
+public class ObjectOrientedStyleSampleTypeConfigConverter implements TypeConfigConverter<Object> {
 
     @Override
     public String type() {
@@ -56,12 +57,14 @@ public class ObjectOrientedStyleSampleTypeConfigConverter implements TypeConfigC
     }
 
     @Override
-    public Behavior<SourceCommand> convert(Config config, ConfigContext configContext, TypesConfigConverter typeConfigConverter) {
-        return SourceExecution.create(new OOSource());
+    public Object convert(Config config, ConfigContext configContext, TypesConfigConverter typeConfigConverter) {
+        return "some-configurable-object";
     }
 
 }
 ```
+
+A useful example is [FileStreamFactoryConfigConverter](https://github.com/euler-io/euler/blob/master/euler-file/src/main/java/com/github/euler/file/FileStreamFactoryConfigConverter.java).
 
 Path Converter
 --------------
@@ -83,6 +86,8 @@ public class ObjectOrientedStyleContextConfigConverter implements ContextConfigC
 
 }
 ```
+
+A useful example [SourceConfigConverter](https://github.com/euler-io/euler/blob/master/euler-config/src/main/java/com/github/euler/configuration/SourceConfigConverter.java).
 
 Extension
 ---------
@@ -112,7 +117,7 @@ public class EulerSampleExtension implements EulerExtension {
 
 }
 ```
-
+A useful example is [FileExtension](https://github.com/euler-io/euler/blob/master/euler-file/src/main/java/com/github/euler/file/FileExtension.java).
 This class must be registered as a [service provider](https://docs.oracle.com/javase/tutorial/ext/basics/spi.html).
 
 Samples
