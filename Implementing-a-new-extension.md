@@ -31,7 +31,7 @@ public class ObjectOrientedStyleSampleTaskConfigConverter extends AbstractTaskCo
 
     @Override
     public Task convert(Config config, ConfigContext ctx, TypesConfigConverter typeConfigConverter, TasksConfigConverter tasksConfigConverter) {
-        String taskName = getName(config, tasksConfigConverter);
+        String taskName = config.getString("name");
         return new OOTask(taskName);
     }
 
