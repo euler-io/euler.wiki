@@ -29,7 +29,7 @@ Example Config File
 }
 ```
 
-Code
+Example Snippet
 ----
 ```java
 Config config = ConfigFactory.parseResources("sample-euler.conf");
