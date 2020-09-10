@@ -15,7 +15,7 @@ Usage
 ==============
 Euler uses [HOCON](https://github.com/lightbend/config/blob/master/HOCON.md#hocon-human-optimized-config-object-notation) as configuration format.
 
-Config File
+Example Config File
 -----------
 ```hocon
 {
